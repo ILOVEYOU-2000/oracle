@@ -1,0 +1,13 @@
+#to dreate a program which opens and reades another program:
+Fetch=input("ENTER THE EXACT NAME OF THE FILE YOU WANT TO ME TO FETCH: ")
+users_code=open(Fetch)
+x=users_code.read()
+# print(x)
+splitted_lines=x.split("\n")
+number_of_lines=len("splitted_lines")
+# print(number_of_lines)
+print("==================")
+print("  ORACLE REPORT")
+print("==================")
+print("file fetched: ",Fetch)
+print("lines detected: ",number_of_lines)
