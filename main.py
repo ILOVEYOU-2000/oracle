@@ -40,6 +40,10 @@ s=ast.dump(tree)
 while_count=0
 if_count=0
 for_count=0
+def_count=0
+from_import_count=0
+regular_import_count=0
+
 for node in ast.walk(tree):
 #     print(type(node))
   if isinstance(node,ast.While):
@@ -52,7 +56,20 @@ for node in ast.walk(tree):
   
   if isinstance(node,ast.For):
      for_count+=1
+
+
+  if isinstance(node,ast.FunctionDef):
+     def_count+=1
+
+  if isinstance(node,ast.ImportFrom):
+     from_import_count+=1
+
+  if isinstance(node,ast.Import):
+     regular_import_count+=1
   
 print("while loop detected:",while_count)
 print("if loop detected:",if_count)
 print("for loop detected:",for_count)
+print("def function found:",def_count)
+print("from imports found",from_import_count)
+print("regular imports found",regular_import_count)

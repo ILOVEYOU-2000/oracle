@@ -1,3 +1,7 @@
+import random
+from pathlib import path
+def greet():
+    print("good morning") 
 y="FALSE"
 while y=="FALSE":
     x=int(input("Enter a number less than 10: "))
